@@ -153,7 +153,7 @@ SIGNAL_CSS = """
   background:linear-gradient(110deg,hsl(var(--h) 90% 52%) 0%,hsl(calc(var(--h) + 18) 90% 55%) 100%)}
 .shade{position:absolute;inset:0;
   background:radial-gradient(ellipse 78% 70% at 50% 50%,rgba(6,7,10,.91) 0%,rgba(6,7,10,.76) 52%,rgba(6,7,10,.52) 100%)}
-.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 3px,transparent 3px 9px)}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 4px,transparent 4px 12px)}
 .kicker{display:flex;align-items:center;gap:16px;font:700 32px/1 "SF Mono",Menlo,monospace;letter-spacing:.22em;
   text-transform:uppercase;color:hsl(var(--h) 95% 78%);margin-bottom:24px;padding-left:.22em}
 .kicker i{display:block;width:18px;height:18px;border-radius:50%;background:hsl(var(--h) 100% 60%);
@@ -161,8 +161,8 @@ SIGNAL_CSS = """
 .title{font-family:-apple-system,"SF Pro Display","Helvetica Neue",sans-serif;font-weight:900;line-height:1.04;
   letter-spacing:-.01em;text-transform:uppercase;color:#fff;
   text-shadow:0 4px 28px rgba(3,3,6,.85),0 0 44px hsl(var(--h) 90% 45% / .45)}
-.sub{margin-top:26px;font:600 30px/1 "SF Mono",Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;
-  color:rgba(255,255,255,.86);padding:10px 22px 10px calc(22px + .18em);border-radius:12px;
+.sub{margin-top:26px;font:700 32px/1 "SF Mono",Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;
+  color:rgba(255,255,255,.92);padding:10px 22px 10px calc(22px + .14em);border-radius:12px;
   background:hsl(var(--h) 90% 60% / .14);border:2px solid hsl(var(--h) 90% 70% / .35)}
 """
 
