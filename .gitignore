@@ -1,3 +1,5 @@
 Tools/posters/
 Tools/masters/
 .DS_Store
+Tools/sources.local.json
+Tools/backups/
