@@ -18,7 +18,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "posters")
 MASTERS = os.path.join(ROOT, "masters")
 COVERS_DIR = os.path.join(os.path.dirname(ROOT), "Covers")
-FOLDER_FOR = {"ai": "AI Picks", "canon": "Film Canon", "lists": "My Lists", "signal": "Fresh & Cloud"}
+FOLDER_FOR = {"ai": "AI Picks", "canon": "Film Canon", "lists": "My Lists", "signal": "Fresh & Cloud",
+              "play": "Family Picks"}
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 MAGICK = "/opt/homebrew/bin/magick"
 
@@ -64,9 +65,21 @@ FRESH_CLOUD = [
     ("cloud-real-debrid", "store.rd", "Real-Debrid", "Your Library", "My Cloud", 214),
 ]
 
+# LeftCoastFam profile (PG-13 capped AIOMetadata "family" config).
+FAMILY_PICKS = [
+    ("family-animated", "family-animated", "Animated Movies", "Movies"),
+    ("family-movies", "family-movies", "Family Movies", "Movies"),
+    ("family-disney-pixar", "family-disney-pixar", "Disney & Pixar", "Movies"),
+    ("family-dreamworks", "family-dreamworks", "DreamWorks & Illumination", "Movies"),
+    ("family-kids-shows", "family-kids-shows", "Kids Shows", "Series"),
+    ("family-family-shows", "family-family-shows", "Family Shows", "Series"),
+    ("family-christmas", "family-christmas", "Christmas Movies", "Holiday"),
+    ("family-adventure", "family-adventure", "Adventure Movies", "Movies"),
+]
+
 # Hue sweep per collection: start hue, end hue (degrees). AI: magenta-violet to teal.
 # Canon: gold, amber, copper, rose gold. Lists: jade to spring green.
-SWEEP = {"ai": (305, 165), "canon": (46, -26), "lists": (176, 112)}
+SWEEP = {"ai": (305, 165), "canon": (46, -26), "lists": (176, 112), "play": (0, 300)}  # play: rainbow
 
 
 def hues(family, n):
@@ -78,7 +91,8 @@ def hues(family, n):
 COVERS = [("ai",) + c + ("", h) for c, h in zip(AI_PICKS, hues("ai", len(AI_PICKS)))] + \
          [("canon",) + c + ("", h) for c, h in zip(FILM_CANON, hues("canon", len(FILM_CANON)))] + \
          [("lists",) + c + ("", h) for c, h in zip(MY_LISTS, hues("lists", len(MY_LISTS)))] + \
-         [("signal",) + c for c in FRESH_CLOUD]
+         [("signal",) + c for c in FRESH_CLOUD] + \
+         [("play",) + c + ("", h) for c, h in zip(FAMILY_PICKS, hues("play", len(FAMILY_PICKS)))]
 
 # Title size by length (Nimue review 2026-12-06): (max chars, AI px, Canon px)
 TIERS = [(11, 120, 124), (16, 104, 108), (999, 88, 92)]  # lists/signal use the AI sizes
@@ -166,6 +180,28 @@ SIGNAL_CSS = """
   background:hsl(var(--h) 90% 60% / .14);border:2px solid hsl(var(--h) 90% 70% / .35)}
 """
 
+PLAY_CSS = """
+.wall img{filter:saturate(.55) contrast(1.05) brightness(.80) blur(2px)}
+.tint{position:absolute;inset:0;mix-blend-mode:color;opacity:.78;
+  background:linear-gradient(130deg,hsl(var(--h) 88% 60%) 0%,hsl(calc(var(--h) + 28) 88% 60%) 100%)}
+.shade{position:absolute;inset:0;
+  background:radial-gradient(ellipse 76% 68% at 50% 50%,rgba(14,8,26,.86) 0%,rgba(14,8,26,.68) 55%,rgba(14,8,26,.40) 100%)}
+.dots{position:absolute;inset:0;background:
+  radial-gradient(circle at 9% 18%,hsl(calc(var(--h) + 60) 95% 66%) 0 14px,transparent 15px),
+  radial-gradient(circle at 92% 22%,hsl(calc(var(--h) + 150) 95% 66%) 0 18px,transparent 19px),
+  radial-gradient(circle at 87% 84%,hsl(calc(var(--h) + 230) 95% 68%) 0 13px,transparent 14px),
+  radial-gradient(circle at 12% 80%,hsl(var(--h) 95% 66%) 0 20px,transparent 21px)}
+.kicker{display:flex;align-items:center;gap:12px;font:800 32px/1 ui-rounded,"SF Pro Rounded",-apple-system,sans-serif;
+  letter-spacing:.16em;text-transform:uppercase;color:#1a1026;background:hsl(var(--h) 95% 72%);
+  padding:12px 28px 12px calc(28px + .16em);border-radius:999px;margin-bottom:28px;
+  box-shadow:0 6px 24px hsl(var(--h) 90% 40% / .55)}
+.title{font-family:ui-rounded,"SF Pro Rounded",-apple-system,sans-serif;font-weight:900;line-height:1.02;
+  letter-spacing:-.01em;color:#fff;
+  text-shadow:0 5px 0 hsl(var(--h) 85% 45%),0 10px 30px rgba(10,4,20,.85)}
+.sub{margin-top:30px;font:800 32px/1 ui-rounded,"SF Pro Rounded",-apple-system,sans-serif;letter-spacing:.16em;
+  text-transform:uppercase;color:hsl(var(--h) 90% 88%)}
+"""
+
 BOOKMARK = '<svg viewBox="0 0 30 38"><path d="M4 0h22a4 4 0 0 1 4 4v34L15 29 0 38V4a4 4 0 0 1 4-4z"/></svg>'
 
 
@@ -209,6 +245,15 @@ def page(family, folder, title, sub, hue, kicker=""):
             % (imgs, BOOKMARK, size, t, html.escape(sub))
         )
         css = BASE_CSS + LISTS_CSS
+    elif family == "play":
+        body = (
+            '<div class="stage"><div class="wall">%s</div><div class="tint"></div><div class="shade"></div>'
+            '<div class="dots"></div><div class="text"><div class="kicker">&#9733; Family Picks</div>'
+            '<div class="title" style="font-size:%dpx">%s</div>%s</div></div>'
+            % (imgs, size, t, "" if any(w in title.split() for w in ("Movies", "Shows")) else
+               '<div class="sub">%s</div>' % html.escape(sub))
+        )
+        css = BASE_CSS + PLAY_CSS
     elif family == "signal":
         body = (
             '<div class="stage"><div class="wall">%s</div><div class="tint"></div><div class="shade"></div>'
