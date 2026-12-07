@@ -1,0 +1,132 @@
+{
+ "metas": [
+  {
+   "id": "tt2056785",
+   "type": "movie",
+   "name": "Wildwood",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "Best Animated Feature: #1, Predicted nominee (Variety, Dec 7, 2026).\n\nPrue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+   "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+   "runtime": "132 min"
+  },
+  {
+   "id": "tt29355505",
+   "type": "movie",
+   "name": "Toy Story 5",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy",
+    "Adventure"
+   ],
+   "description": "Best Animated Feature: #2, Predicted nominee (Variety, Dec 7, 2026).\n\nWhen Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+   "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt1756855",
+   "type": "movie",
+   "name": "Coyote vs. Acme",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Adventure",
+    "Family",
+    "Animation"
+   ],
+   "description": "Best Animated Feature: #3, Predicted nominee (Variety, Dec 7, 2026).\n\nAfter Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+   "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+   "runtime": "103 min"
+  },
+  {
+   "id": "tt36639956",
+   "type": "movie",
+   "name": "Iron Boy",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Family"
+   ],
+   "description": "Best Animated Feature: #4, Predicted nominee (Variety, Dec 7, 2026).\n\n11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
+   "poster": "https://image.tmdb.org/t/p/w500/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt22183852",
+   "type": "movie",
+   "name": "Tangles",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Comedy",
+    "History"
+   ],
+   "description": "Best Animated Feature: #5, Predicted nominee (Variety, Dec 7, 2026).\n\nA young woman is forced to return to the conservative small town where her bizarre family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+   "poster": "https://image.tmdb.org/t/p/w500/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
+   "runtime": "102 min"
+  },
+  {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Crime",
+    "Mystery"
+   ],
+   "description": "Best Animated Feature: #6, In contention (Variety, Dec 7, 2026).\n\nIn Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt36583977",
+   "type": "movie",
+   "name": "Forgotten Island",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Adventure",
+    "Family",
+    "Comedy"
+   ],
+   "description": "Best Animated Feature: #7, In contention (Variety, Dec 7, 2026).\n\nTwo high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
+   "poster": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
+   "runtime": "109 min"
+  },
+  {
+   "id": "tt26443616",
+   "type": "movie",
+   "name": "Hoppers",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy",
+    "Family",
+    "Science Fiction"
+   ],
+   "description": "Best Animated Feature: #8, In contention (Variety, Dec 7, 2026).\n\nScientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+   "poster": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+   "runtime": "104 min"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "community.leftcoast.oscars2027",
+ "version": "1.0.20261207",
+ "name": "Oscars 2027 Predictions",
+ "description": "Predicted nominees and frontrunners for the 99th Academy Awards (March 14, 2027), one catalog per category. Source: Variety Awards Circuit (Clayton Davis), category rankings; pages updated Nov 19 - Dec 7, 2026. As of Dec 7, 2026.",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie"
+ ],
+ "idPrefixes": [
+  "tt",
+  "tmdb:"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "oscars2027.picture",
+   "name": "Best Picture"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.director",
+   "name": "Best Director"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.actor",
+   "name": "Best Actor"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.actress",
+   "name": "Best Actress"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.supporting-actor",
+   "name": "Best Supporting Actor"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.supporting-actress",
+   "name": "Best Supporting Actress"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.original-screenplay",
+   "name": "Best Original Screenplay"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.adapted-screenplay",
+   "name": "Best Adapted Screenplay"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.cinematography",
+   "name": "Best Cinematography"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.animated-feature",
+   "name": "Best Animated Feature"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.animated-short",
+   "name": "Best Animated Short"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.international",
+   "name": "Best International Feature"
+  },
+  {
+   "type": "movie",
+   "id": "oscars2027.documentary",
+   "name": "Best Documentary Feature"
+  }
+ ],
+ "behaviorHints": {
+  "configurable": false,
+  "configurationRequired": false
+ }
+}

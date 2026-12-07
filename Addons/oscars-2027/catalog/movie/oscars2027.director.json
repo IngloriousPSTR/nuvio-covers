@@ -1,0 +1,143 @@
+{
+ "metas": [
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Fantasy"
+   ],
+   "description": "Best Director: #1, Predicted nominee (Variety, Dec 7, 2026).\n\nOdysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+   "runtime": "173 min"
+  },
+  {
+   "id": "tt15799564",
+   "type": "movie",
+   "name": "Wild Horse Nine",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Best Director: #2, Predicted nominee (Variety, Dec 7, 2026).\n\nShortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+   "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt35511966",
+   "type": "movie",
+   "name": "LA BOLA NEGRA",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Best Director: #3, Predicted nominee (Variety, Dec 7, 2026).\n\nThe intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+   "poster": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+   "runtime": "159 min"
+  },
+  {
+   "id": "tt14173636",
+   "type": "movie",
+   "name": "The Invite",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Best Director: #4, Predicted nominee (Variety, Dec 7, 2026).\n\nJoe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+   "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Possible Love",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Best Director: #5, Predicted nominee (Variety, Dec 7, 2026).\n\nA laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
+   "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
+   "runtime": "167 min"
+  },
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Director: #6, In contention (Variety, Dec 7, 2026).\n\nThirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+   "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "runtime": "175 min"
+  },
+  {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "releaseInfo": "2026",
+   "genres": [
+    "Science Fiction",
+    "Adventure"
+   ],
+   "description": "Best Director: #7, In contention (Variety, Dec 7, 2026).\n\nNearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+   "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "runtime": "151 min"
+  },
+  {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Project Hail Mary",
+   "releaseInfo": "2026",
+   "genres": [
+    "Science Fiction",
+    "Adventure"
+   ],
+   "description": "Best Director: #8, In contention (Variety, Dec 7, 2026).\n\nScience teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+   "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+   "runtime": "157 min"
+  },
+  {
+   "id": "tt35410859",
+   "type": "movie",
+   "name": "Fjord",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Best Director: #9, In contention (Variety, Dec 7, 2026).\n\nFollowing the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+   "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+   "runtime": "147 min"
+  },
+  {
+   "id": "tt36834996",
+   "type": "movie",
+   "name": "All of a Sudden",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Best Director: #10, In contention (Variety, Dec 7, 2026).\n\nDirector of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+   "poster": "https://image.tmdb.org/t/p/w500/lJfuJhVi1V0roJvIcg4LuHoLvXj.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+   "runtime": "197 min"
+  }
+ ]
+}

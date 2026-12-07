@@ -1,0 +1,143 @@
+{
+ "metas": [
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Supporting Actress: #1, Predicted nominee (Variety, Dec 7, 2026).\n\nThirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+   "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "runtime": "175 min"
+  },
+  {
+   "id": "tt14173636",
+   "type": "movie",
+   "name": "The Invite",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "description": "Best Supporting Actress: #2, Predicted nominee (Variety, Dec 7, 2026).\n\nJoe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+   "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Fantasy"
+   ],
+   "description": "Best Supporting Actress: #3, Predicted nominee (Variety, Dec 7, 2026).\n\nOdysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+   "runtime": "173 min"
+  },
+  {
+   "id": "tt13652154",
+   "type": "movie",
+   "name": "Mouse",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "description": "Best Supporting Actress: #4, Predicted nominee (Variety, Dec 7, 2026).\n\nIn 2002 Arkansas, Callie and Minnie’s friendship is suddenly upended the summer before their senior year of high school. Left rudderless without her best friend, Minnie forms a complicated bond with Callie’s mother.",
+   "poster": "https://image.tmdb.org/t/p/w500/iKBFfOCdeu21lxxLxWaSAXxkmJ5.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/pWxGu2Is2J0kReGDbQazGvrxJI9.jpg",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt36834996",
+   "type": "movie",
+   "name": "All of a Sudden",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Best Supporting Actress: #5, Predicted nominee (Variety, Dec 7, 2026).\n\nDirector of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+   "poster": "https://image.tmdb.org/t/p/w500/lJfuJhVi1V0roJvIcg4LuHoLvXj.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+   "runtime": "197 min"
+  },
+  {
+   "id": "tt35638092",
+   "type": "movie",
+   "name": "Tender Loving Care",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "description": "Best Supporting Actress: #6, In contention (Variety, Dec 7, 2026).\n\nAmy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
+   "poster": "https://image.tmdb.org/t/p/w500/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+   "runtime": "108 min"
+  },
+  {
+   "id": "tt37304295",
+   "type": "movie",
+   "name": "Fatherland",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Best Supporting Actress: #7, In contention (Variety, Dec 7, 2026).\n\nIn 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+   "poster": "https://image.tmdb.org/t/p/w500/e3W8lQoCwORK8H8bYKaDe5pW9Xy.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+   "runtime": "82 min"
+  },
+  {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Project Hail Mary",
+   "releaseInfo": "2026",
+   "genres": [
+    "Science Fiction",
+    "Adventure"
+   ],
+   "description": "Best Supporting Actress: #8, In contention (Variety, Dec 7, 2026).\n\nScience teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+   "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+   "runtime": "157 min"
+  },
+  {
+   "id": "tt37363222",
+   "type": "movie",
+   "name": "Elsinore",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Best Supporting Actress: #9, In contention (Variety, Dec 7, 2026).\n\nThe true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
+   "poster": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
+   "runtime": "111 min"
+  },
+  {
+   "id": "tt35511966",
+   "type": "movie",
+   "name": "LA BOLA NEGRA",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Best Supporting Actress: #10, In contention (Variety, Dec 7, 2026).\n\nThe intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+   "poster": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+   "runtime": "159 min"
+  }
+ ]
+}

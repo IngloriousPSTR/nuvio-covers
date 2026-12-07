@@ -1,0 +1,162 @@
+{
+ "metas": [
+  {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "releaseInfo": "2026",
+   "genres": [
+    "Science Fiction",
+    "Adventure"
+   ],
+   "description": "Best Cinematography: #1, Predicted nominee (Variety, Dec 7, 2026).\n\nNearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+   "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "runtime": "151 min"
+  },
+  {
+   "id": "tt33764258",
+   "type": "movie",
+   "name": "The Odyssey",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Fantasy"
+   ],
+   "description": "Best Cinematography: #2, Predicted nominee (Variety, Dec 7, 2026).\n\nOdysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+   "runtime": "173 min"
+  },
+  {
+   "id": "tt35511966",
+   "type": "movie",
+   "name": "LA BOLA NEGRA",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "description": "Best Cinematography: #3, Predicted nominee (Variety, Dec 7, 2026).\n\nThe intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+   "poster": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+   "runtime": "159 min"
+  },
+  {
+   "id": "tt12042730",
+   "type": "movie",
+   "name": "Project Hail Mary",
+   "releaseInfo": "2026",
+   "genres": [
+    "Science Fiction",
+    "Adventure"
+   ],
+   "description": "Best Cinematography: #4, Predicted nominee (Variety, Dec 7, 2026).\n\nScience teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+   "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+   "runtime": "157 min"
+  },
+  {
+   "id": "tt35514120",
+   "type": "movie",
+   "name": "Werwulf",
+   "releaseInfo": "2026",
+   "genres": [
+    "Horror",
+    "Drama"
+   ],
+   "description": "Best Cinematography: #5, Predicted nominee (Variety, Dec 7, 2026).\n\nA harrowing tale of devotion, damnation and the devil within.",
+   "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+   "runtime": "120 min"
+  },
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Cinematography: #6, In contention (Variety, Dec 7, 2026).\n\nThirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+   "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "runtime": "175 min"
+  },
+  {
+   "id": "tt31450459",
+   "type": "movie",
+   "name": "Digger",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Science Fiction"
+   ],
+   "description": "Best Cinematography: #7, In contention (Variety, Dec 7, 2026).\n\nThe most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+   "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+   "runtime": "129 min"
+  },
+  {
+   "id": "tt37171180",
+   "type": "movie",
+   "name": "Artificial",
+   "releaseInfo": "2026",
+   "genres": [
+    "History",
+    "Drama",
+    "Comedy"
+   ],
+   "description": "Best Cinematography: #8, In contention (Variety, Dec 7, 2026).\n\nIn November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+   "poster": "https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+   "runtime": "141 min"
+  },
+  {
+   "id": "tt34206385",
+   "type": "movie",
+   "name": "Primetime",
+   "releaseInfo": "2026",
+   "genres": [
+    "Thriller",
+    "Drama",
+    "Crime"
+   ],
+   "description": "Best Cinematography: #9, In contention (Variety, Dec 7, 2026).\n\nIn 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+   "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+   "runtime": "110 min"
+  },
+  {
+   "id": "tt15799564",
+   "type": "movie",
+   "name": "Wild Horse Nine",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "Best Cinematography: #10, In contention (Variety, Dec 7, 2026).\n\nShortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+   "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+   "runtime": "117 min"
+  },
+  {
+   "id": "tt37304295",
+   "type": "movie",
+   "name": "Fatherland",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "History"
+   ],
+   "description": "Best Cinematography: #11, In contention (Variety, Dec 7, 2026).\n\nIn 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+   "poster": "https://image.tmdb.org/t/p/w500/e3W8lQoCwORK8H8bYKaDe5pW9Xy.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+   "runtime": "82 min"
+  }
+ ]
+}

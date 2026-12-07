@@ -1,0 +1,132 @@
+{
+ "metas": [
+  {
+   "id": "tt43437558",
+   "type": "movie",
+   "name": "Please",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Best Animated Short: #1, Predicted nominee (Variety, Dec 7, 2026).\n\nPLEASE is a dark comedy about humankind’s desire to love and be loved. An animated short centred around neediness, intimacy and romance. In a world that preaches self-control, the film explores the vulnerable sides of ourselves we try to hide.",
+   "poster": "https://image.tmdb.org/t/p/w500/Shw3N68WNNO7ySEjGiLTtLwjRJ.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/vFKLbwBGOTW73RPDRPIB6BGHahI.jpg",
+   "runtime": "9 min"
+  },
+  {
+   "id": "tt41857869",
+   "type": "movie",
+   "name": "Saba",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Best Animated Short: #2, Predicted nominee (Variety, Dec 7, 2026).\n\nIn an abstract and symbolic world where gravity is reversed, a unique bond forms between a grandfather and his grandson. As Saba, the grandfather guides the boy through this surreal reality, a violent storm strikes, tearing one of the ropes anchoring their home - and with it, their life together. After suffering a devastating loss of Saba, the boy embarks on an emotional journey in search of closure. Through a stylized and poetic visual language, the film explores life's fundamental questions: the paths we take, separation from those we love, and the endless effort to find closure, reconcile loss, and move forward.",
+   "poster": "https://image.tmdb.org/t/p/w500/umjU6KiIU4aOkEtG2GjXXAobwKj.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/185NgSgn9y1LbvYuqmhl79hxWfs.jpg",
+   "runtime": "9 min"
+  },
+  {
+   "id": "tt36854901",
+   "type": "movie",
+   "name": "Dog Alone",
+   "releaseInfo": "2025",
+   "genres": [
+    "Animation"
+   ],
+   "description": "Best Animated Short: #3, Predicted nominee (Variety, Dec 7, 2026).\n\nA dog was abandoned in its home at the same time my grandfather became a widower, and I was returning from London, a place where I felt lonelier than ever.",
+   "poster": "https://image.tmdb.org/t/p/w500/lIiVlrpO7sqb4MYh4KbNT3YzcgD.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/3eMzpbno9g4Cq9ela83FJUrrAuf.jpg",
+   "runtime": "13 min"
+  },
+  {
+   "id": "tt38575422",
+   "type": "movie",
+   "name": "Corpus Christi",
+   "releaseInfo": "2025",
+   "genres": [
+    "Animation",
+    "Drama"
+   ],
+   "description": "Best Animated Short: #4, Predicted nominee (Variety, Dec 7, 2026).\n\nAdela, a woman with an undiagnosed mental illness, seeks relief through folk rituals. Misunderstood by her family and a medical system that offers her only medication, she lives convinced that someone, or something, is watching her. At times, she feels its presence: it touches her, hurts her, and leaves her bedridden for days. Only religion seems to offer her a sympathetic ear, leading her to consult a healer and confess the disturbing origin of her suffering.",
+   "poster": "https://image.tmdb.org/t/p/w500/4cPx42GlQlNusu07CnmMGjarrFU.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/lEdvjq6eYxJYv1iSvl0SjSM9knc.jpg",
+   "runtime": "12 min"
+  },
+  {
+   "id": "tt37675860",
+   "type": "movie",
+   "name": "God Is Shy",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Mystery",
+    "Fantasy",
+    "Horror",
+    "Drama"
+   ],
+   "description": "Best Animated Short: #5, Predicted nominee (Variety, Dec 7, 2026).\n\nDuring a train ride, Ariel and Paul pass the time sketching their deepest fears. Their game takes an unexpected turn when Gilda, a mysterious passenger, intrudes on their exchange. Yet, her relationship with fear seems far less innocent than their playful drawings.",
+   "poster": "https://image.tmdb.org/t/p/w500/9TcNiAZoVHVtvUhlAHJ1kObsqaB.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/mHH06LwSeYt0bqSLswZTXgoUOem.jpg",
+   "runtime": "16 min"
+  },
+  {
+   "id": "tt37227157",
+   "type": "movie",
+   "name": "Dollhouse Elephant",
+   "releaseInfo": "2025",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Best Animated Short: #6, In contention (Variety, Dec 7, 2026).\n\nA group of neighbours, each focused on their own goals, must learn to communicate and consider one another. But when small, everyday actions trigger unexpected consequences, they are forced into interactions that challenge their independence.",
+   "poster": "https://image.tmdb.org/t/p/w500/A0AQSZezo8HgDeoTO9uv2YJrTtK.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/kikR9XZ2wWHVuORgfJS7J4LaUmv.jpg",
+   "runtime": "11 min"
+  },
+  {
+   "id": "tt39183773",
+   "type": "movie",
+   "name": "Paper Trail",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Drama"
+   ],
+   "description": "Best Animated Short: #7, In contention (Variety, Dec 7, 2026).\n\nA life, seen through paper.",
+   "poster": "https://image.tmdb.org/t/p/w500/AiurfAE3tMx0wFg7uwnFrE3JaR9.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/6EqRbKNsoOZRqehok7pnruJyfoh.jpg",
+   "runtime": "14 min"
+  },
+  {
+   "id": "tt39370801",
+   "type": "movie",
+   "name": "With Tapes and Toasts in the Car",
+   "releaseInfo": "2025",
+   "genres": [
+    "Drama",
+    "Animation"
+   ],
+   "description": "Best Animated Short: #8, In contention (Variety, Dec 7, 2026).\n\nIn the face of her body fading into stardust, Shari realizes what truly matters to her.",
+   "poster": "https://image.tmdb.org/t/p/w500/56K4TnJCRnTkoE1TtA4aqiqvCE6.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/d5suZYbhs1HIGXTUCOkd4UGAqSF.jpg",
+   "runtime": "14 min"
+  },
+  {
+   "id": "tt36724193",
+   "type": "movie",
+   "name": "Water Girl",
+   "releaseInfo": "2025",
+   "genres": [
+    "Animation"
+   ],
+   "description": "Best Animated Short: #9, In contention (Variety, Dec 7, 2026).\n\nMia has spent her whole life freediving, fishing and gliding through seaweed and rocks. Time has passed, tracing its lines on her body, and shaping the landscapes around her. Loved ones have vanished. Tonight, Mia remembers.",
+   "poster": "https://image.tmdb.org/t/p/w500/d6jLI05RbccPDJLLDWbH0jCw5MK.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/9o1RVL7ZcU2L1iGMITxjle3Wr1P.jpg",
+   "runtime": "15 min"
+  }
+ ]
+}

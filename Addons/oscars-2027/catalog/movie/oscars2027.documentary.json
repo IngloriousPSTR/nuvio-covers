@@ -1,0 +1,137 @@
+{
+ "metas": [
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Documentary Feature: #1, Predicted nominee (Variety, Dec 7, 2026).\n\nThirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+   "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "runtime": "175 min"
+  },
+  {
+   "id": "tt44766123",
+   "type": "movie",
+   "name": "NAZA",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Documentary Feature: #2, Predicted nominee (Variety, Dec 7, 2026).\n\nFilmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+   "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+   "runtime": "77 min"
+  },
+  {
+   "id": "tt39149951",
+   "type": "movie",
+   "name": "American Doctor",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary",
+    "War"
+   ],
+   "description": "Best Documentary Feature: #3, Predicted nominee (Variety, Dec 7, 2026).\n\nUnited by a shared oath to save lives, three American doctors—Palestinian, Jewish, and Zoroastrian—work in a besieged hospital in Gaza in the middle of a genocide comitted by Israel, and return to the United States to fight for the patients and colleagues they left behind.",
+   "poster": "https://image.tmdb.org/t/p/w500/sOSrlaXvItVdwU1P5Qpttcl12sd.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/yzNoanH2Jfn5bj7d6reKeaAbd4S.jpg",
+   "runtime": "90 min"
+  },
+  {
+   "id": "tt41593500",
+   "type": "movie",
+   "name": "Rehearsals for a Revolution",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Documentary Feature: #4, Predicted nominee (Variety, Dec 7, 2026).\n\nThrough five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
+   "poster": "https://image.tmdb.org/t/p/w500/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt39163347",
+   "type": "movie",
+   "name": "Once Upon a Time in Harlem",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Documentary Feature: #5, Predicted nominee (Variety, Dec 7, 2026).\n\nA decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance.",
+   "poster": "https://image.tmdb.org/t/p/w500/ghtVQdCwRJCJzP9Q2AeapDJcdcm.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/A8ek1gywNmshNlwgqxLwPuZdDXn.jpg",
+   "runtime": "100 min"
+  },
+  {
+   "id": "tt14829578",
+   "type": "movie",
+   "name": "Concrete Land",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary",
+    "Family",
+    "Drama"
+   ],
+   "description": "Best Documentary Feature: #6, In contention (Variety, Dec 7, 2026).\n\nAn intimate story of three generations of a Palestinian Bedouin family in Jordan. Facing displacement, racism and internal conflict, their love, humour, and resilience are tested to the limit.",
+   "poster": "https://image.tmdb.org/t/p/w500/s2QF3MmKGxMBU0Y0d5lW0aiKVXM.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/z2VrXxUlhpZ2mew1CSKzzgSNl6Q.jpg",
+   "runtime": "101 min"
+  },
+  {
+   "id": "tt39150043",
+   "type": "movie",
+   "name": "To Hold a Mountain",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Documentary Feature: #7, In contention (Variety, Dec 7, 2026).\n\nIn the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.",
+   "poster": "https://image.tmdb.org/t/p/w500/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/fgTEyr4hpdEXdsnzZOssqQtipTj.jpg",
+   "runtime": "105 min"
+  },
+  {
+   "id": "tt27041231",
+   "type": "movie",
+   "name": "Musk",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Documentary Feature: #8, In contention (Variety, Dec 7, 2026).\n\nAn incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
+   "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
+   "runtime": "238 min"
+  },
+  {
+   "id": "tt38983842",
+   "type": "movie",
+   "name": "One in a Million",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Documentary Feature: #9, In contention (Variety, Dec 7, 2026).\n\nFilmed over 10 years, one girl's epic journey from Syria to Germany and back again. She and her family navigate war, exile, and heartbreak in a foreign land, illuminating the complexities of the refugee experience.",
+   "poster": "https://image.tmdb.org/t/p/w500/qWo7cco1odg9IKob0x1aVtuOCLW.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/cr3Pk2bWdQQBpfvQD2xV4sL0I7p.jpg",
+   "runtime": "107 min"
+  },
+  {
+   "id": "tt18163224",
+   "type": "movie",
+   "name": "A Fox Under a Pink Moon",
+   "releaseInfo": "2026",
+   "genres": [
+    "Documentary"
+   ],
+   "description": "Best Documentary Feature: #10, In contention (Variety, Dec 7, 2026).\n\nAt just 16, Soraya is already creating stunning drawings and sculptures that are as beautiful as they are dark. This strong-willed Afghan sculptor and illustrator has been trying for five years to escape Iran and join her mother in Austria.",
+   "poster": "https://image.tmdb.org/t/p/w500/pWhGSn4IaPOfNAgh9ZhGVhkuvO1.jpg",
+   "background": "https://image.tmdb.org/t/p/w1280/sdMLtTxADRF3WAHmtL9oUFNY5wt.jpg",
+   "runtime": "76 min"
+  }
+ ]
+}

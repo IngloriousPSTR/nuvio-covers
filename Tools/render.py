@@ -19,7 +19,7 @@ SRC = os.path.join(ROOT, "posters")
 MASTERS = os.path.join(ROOT, "masters")
 COVERS_DIR = os.path.join(os.path.dirname(ROOT), "Covers")
 FOLDER_FOR = {"ai": "AI Picks", "canon": "Film Canon", "lists": "My Lists", "signal": "Fresh & Cloud",
-              "play": "Family Picks"}
+              "play": "Family Picks", "awards": "Oscars 2027"}
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 MAGICK = "/opt/homebrew/bin/magick"
 
@@ -77,9 +77,28 @@ FAMILY_PICKS = [
     ("family-adventure", "family-adventure", "Adventure Movies", "Movies"),
 ]
 
+# The Two profile: Oscars 2027 predictions (static add-on in Addons/oscars-2027, one catalog per category).
+OSCARS_2027 = [
+    ("oscars-picture", "oscars2027.picture", "Best Picture", "Predicted Nominees"),
+    ("oscars-director", "oscars2027.director", "Best Director", "Predicted Nominees"),
+    ("oscars-actor", "oscars2027.actor", "Best Actor", "Predicted Nominees"),
+    ("oscars-actress", "oscars2027.actress", "Best Actress", "Predicted Nominees"),
+    ("oscars-supporting-actor", "oscars2027.supporting-actor", "Supporting Actor", "Predicted Nominees"),
+    ("oscars-supporting-actress", "oscars2027.supporting-actress", "Supporting Actress", "Predicted Nominees"),
+    ("oscars-original-screenplay", "oscars2027.original-screenplay", "Original Screenplay", "Predicted Nominees"),
+    ("oscars-adapted-screenplay", "oscars2027.adapted-screenplay", "Adapted Screenplay", "Predicted Nominees"),
+    ("oscars-cinematography", "oscars2027.cinematography", "Cinematography", "Predicted Nominees"),
+    ("oscars-animated-feature", "oscars2027.animated-feature", "Animated Feature", "Predicted Nominees"),
+    ("oscars-animated-short", "oscars2027.animated-short", "Animated Short", "Predicted Nominees"),
+    ("oscars-international", "oscars2027.international", "International Feature", "Predicted Nominees"),
+    ("oscars-documentary", "oscars2027.documentary", "Documentary Feature", "Predicted Nominees"),
+]
+
 # Hue sweep per collection: start hue, end hue (degrees). AI: magenta-violet to teal.
 # Canon: gold, amber, copper, rose gold. Lists: jade to spring green.
-SWEEP = {"ai": (305, 165), "canon": (46, -26), "lists": (176, 112), "play": (0, 300)}  # play: rainbow
+# Awards: a narrow champagne-to-bronze sweep so every Oscars folder stays gold on black.
+SWEEP = {"ai": (305, 165), "canon": (46, -26), "lists": (176, 112), "play": (0, 300),  # play: rainbow
+         "awards": (52, 22)}
 
 
 def hues(family, n):
@@ -92,7 +111,8 @@ COVERS = [("ai",) + c + ("", h) for c, h in zip(AI_PICKS, hues("ai", len(AI_PICK
          [("canon",) + c + ("", h) for c, h in zip(FILM_CANON, hues("canon", len(FILM_CANON)))] + \
          [("lists",) + c + ("", h) for c, h in zip(MY_LISTS, hues("lists", len(MY_LISTS)))] + \
          [("signal",) + c for c in FRESH_CLOUD] + \
-         [("play",) + c + ("", h) for c, h in zip(FAMILY_PICKS, hues("play", len(FAMILY_PICKS)))]
+         [("play",) + c + ("", h) for c, h in zip(FAMILY_PICKS, hues("play", len(FAMILY_PICKS)))] + \
+         [("awards",) + c + ("", h) for c, h in zip(OSCARS_2027, hues("awards", len(OSCARS_2027)))]
 
 # Title size by length (Nimue review 2026-12-06): (max chars, AI px, Canon px)
 TIERS = [(11, 120, 124), (16, 104, 108), (999, 88, 92)]  # lists/signal use the AI sizes
@@ -202,6 +222,34 @@ PLAY_CSS = """
   text-transform:uppercase;color:hsl(var(--h) 90% 88%)}
 """
 
+AWARDS_CSS = """
+.wall img{filter:grayscale(1) contrast(1.12) brightness(.55) blur(2.5px)}
+.tint{position:absolute;inset:0;mix-blend-mode:color;background:hsl(var(--h) 70% 45% / .80)}
+.shade{position:absolute;inset:0;
+  background:radial-gradient(ellipse 74% 66% at 50% 50%,rgba(6,5,3,.95) 0%,rgba(6,5,3,.82) 55%,rgba(6,5,3,.58) 100%)}
+.rays{position:absolute;left:50%;top:50%;width:1500px;height:1500px;transform:translate(-50%,-50%);opacity:.16;
+  background:repeating-conic-gradient(from 0deg,hsl(var(--h) 80% 62%) 0deg 1.2deg,transparent 1.2deg 10deg);
+  -webkit-mask:radial-gradient(closest-side,transparent 30%,#000 60%,transparent 100%)}
+.deco{position:absolute;inset:34px;border:2px solid hsl(var(--h) 70% 60% / .75)}
+.deco:after{content:"";position:absolute;inset:10px;border:1px solid hsl(var(--h) 70% 60% / .40)}
+.corner{position:absolute;width:46px;height:46px;border:4px solid hsl(var(--h) 80% 64%)}
+.c1{left:24px;top:24px;border-right:0;border-bottom:0}.c2{right:24px;top:24px;border-left:0;border-bottom:0}
+.c3{left:24px;bottom:24px;border-right:0;border-top:0}.c4{right:24px;bottom:24px;border-left:0;border-top:0}
+.text{padding:0 110px}
+.kicker{display:flex;align-items:center;gap:18px;font:600 32px/1 "Avenir Next",-apple-system,sans-serif;
+  letter-spacing:.42em;text-transform:uppercase;color:hsl(var(--h) 80% 72%);padding-left:.42em}
+.kicker i{display:block;width:90px;height:2px;background:linear-gradient(90deg,transparent,hsl(var(--h) 80% 64%))}
+.kicker i:last-child{background:linear-gradient(90deg,hsl(var(--h) 80% 64%),transparent)}
+.star{margin:20px 0 14px;font:32px/1 serif;color:hsl(var(--h) 85% 66%);letter-spacing:.5em;padding-left:.5em}
+.title{font-family:Didot,"Bodoni 72",Baskerville,Georgia,serif;font-weight:700;line-height:1.02;letter-spacing:.01em;
+  background:linear-gradient(180deg,hsl(calc(var(--h) + 6) 95% 88%) 0%,hsl(var(--h) 80% 62%) 55%,hsl(calc(var(--h) - 8) 75% 42%) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 4px 18px rgba(0,0,0,.75))}
+.sub{margin-top:26px;font:600 30px/1 "Avenir Next",-apple-system,sans-serif;letter-spacing:.30em;text-transform:uppercase;
+  color:hsl(var(--h) 40% 88% / .90);padding:12px 26px 12px calc(26px + .30em);
+  border-top:1px solid hsl(var(--h) 70% 60% / .55);border-bottom:1px solid hsl(var(--h) 70% 60% / .55)}
+"""
+
 BOOKMARK = '<svg viewBox="0 0 30 38"><path d="M4 0h22a4 4 0 0 1 4 4v34L15 29 0 38V4a4 4 0 0 1 4-4z"/></svg>'
 
 
@@ -254,6 +302,16 @@ def page(family, folder, title, sub, hue, kicker=""):
                '<div class="sub">%s</div>' % html.escape(sub))
         )
         css = BASE_CSS + PLAY_CSS
+    elif family == "awards":
+        body = (
+            '<div class="stage"><div class="wall">%s</div><div class="tint"></div><div class="shade"></div>'
+            '<div class="rays"></div><div class="deco"></div>'
+            '<div class="corner c1"></div><div class="corner c2"></div><div class="corner c3"></div><div class="corner c4"></div>'
+            '<div class="text"><div class="kicker"><i></i>Oscars 2027<i></i></div><div class="star">&#9733;&#9733;&#9733;</div>'
+            '<div class="title" style="font-size:%dpx">%s</div><div class="sub">%s</div></div></div>'
+            % (imgs, size, t, html.escape(sub))
+        )
+        css = BASE_CSS + AWARDS_CSS
     elif family == "signal":
         body = (
             '<div class="stage"><div class="wall">%s</div><div class="tint"></div><div class="shade"></div>'
